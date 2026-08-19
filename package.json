@@ -1,0 +1,25 @@
+{
+  "name": "retail-pos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modern mobile-first Retail POS System",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "db:generate": "pnpm --filter @retail-pos/api db:generate",
+    "db:migrate": "pnpm --filter @retail-pos/api db:migrate",
+    "db:push": "pnpm --filter @retail-pos/api db:push",
+    "db:studio": "pnpm --filter @retail-pos/api db:studio",
+    "db:seed": "pnpm --filter @retail-pos/api db:seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": ">=20"
+  }
+}
